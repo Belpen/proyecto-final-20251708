@@ -1,0 +1,92 @@
+* { box-sizing: border-box; }
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.barra-principal { background-color: #14352a; }
+.logo-nav {
+  height: 48px;
+  width: auto;
+}
+.navbar-nav .nav-link:hover { color: #d4e07f; }
+#inicio {
+  background-color: #14352a;
+  color: #ffffff;
+  padding: 80px 0;
+  text-align: center;
+}
+
+#inicio h1 { color: #d4e07f; }
+
+.btn-boton {
+  background-color: #d4e07f;
+  color: #14352a;
+}
+
+.btn-boton:hover {
+  background-color: #276b4b;
+  color: #ffffff;
+}
+
+.fila-tarjetas { margin-top: 40px; }
+
+.tarjeta {
+  background-color: #276b4b;
+  color: #ffffff;
+  border: 2px solid #14352a;
+  margin-bottom: 20px;
+}
+
+.tarjeta .card-title { color: #d4e07f; }
+
+.fila-tarjetas > div:nth-child(2) .tarjeta {
+  border-color: #d4e07f;
+}
+body { font-family: 'Open Sans', sans-serif; }
+
+h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+.pie {
+  background-color: #14352a;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+.tarjeta { position: relative; }
+
+.etiqueta-nuevo {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #d4e07f;
+  color: #14352a;
+  padding: 4px 10px;
+  border: 1px solid #14352a;
+}
+
+.barra-lateral {
+  background-color: #276b4b;
+  color: #ffffff;
+  padding: 20px;
+  border: 2px solid #14352a;
+}
+
+.barra-lateral h2 { color: #d4e07f; }
+
+/*parte de contacto*/
+h1 {
+  font-size: 2.5rem;
+  color: #14352a;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 1.6rem;
+  color: #276b4b;
+  margin-top: 30px;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
